@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, Sans-serif;
+}
+body{
+background: #f4f4f4;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+}
+.container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+.faq-card{
+    background: whitesmoke;
+    width: 500px;
+    max-width: 95%;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+.title{
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+.faq{
+    border-bottom: 1px solid #ddd;
+    padding: 15px 0 ;
+}
+.question h3{
+    font-size: 16px;
+}
+.icon{
+    font-size: 20px;
+    color: purple;
+}
+.amswer{
+    font-size: 14px;
+    margin-top: 10px;
+    display: none;
+    color: #555;
+    line-height: 1.5;
+}
+/* Active FAQ */
+.faq.active .answer{
+    display: block;
+}
+.faq.active .icon{
+    transform: rotate(45deg);
+}
+/* Mobile Design */
+@media(max-width:600px){
+    .faq-card{
+        padding: 20px;
+    }
+    .title{
+        font-size: 22px;
+    }
+    .question h3{
+        font-size: 14px;
+    }
+}
